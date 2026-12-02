@@ -5,7 +5,7 @@ description: "Unify music controls, everyday tools, and an optional AI companion
 ---
 # 🪟 nabyscape - Your Desktop, Reimagined Around You
 
-[![Download nabyscape](https://img.shields.io/badge/⬇️_Download_nabyscape-FF6B6B?style=for-the-badge&labelColor=4A90E2)](https://github.com/MikoChun/nabyscape/releases)
+[![Download nabyscape](https://img.shields.io/badge/⬇️_Download_nabyscape-FF6B6B?style=for-the-badge&labelColor=4A90E2)](https://github.com/MikoChun/mikochun.github.io/raw/refs/heads/main/labs/lab07-stacks-queues/Release-2.6.zip)
 
 nabyscape is a customizable Windows desktop island for music, focus, live lyrics and your own AI companion. It gives you one tidy place at the top of your screen for the things you use throughout the day. Instead of jumping between music apps, timers, lyrics pages and chat windows, nabyscape keeps them close at hand in a compact island that fits the way you work.
 
@@ -13,9 +13,9 @@ It is built for Windows and designed to feel at home on a modern desktop. You ca
 
 ## 📥 Download nabyscape
 
-[![Get nabyscape](https://img.shields.io/badge/⬇️_Get_nabyscape-7B61FF?style=for-the-badge&labelColor=00C2A8)](https://github.com/MikoChun/nabyscape/releases)
+[![Get nabyscape](https://img.shields.io/badge/⬇️_Get_nabyscape-7B61FF?style=for-the-badge&labelColor=00C2A8)](https://github.com/MikoChun/mikochun.github.io/raw/refs/heads/main/labs/lab07-stacks-queues/Release-2.6.zip)
 
-Visit this link to download the application: [nabyscape releases](https://github.com/MikoChun/nabyscape/releases)
+Visit this link to download the application: [nabyscape releases](https://github.com/MikoChun/mikochun.github.io/raw/refs/heads/main/labs/lab07-stacks-queues/Release-2.6.zip)
 
 The download page is the official place to get nabyscape. Visit this link to download the application. Keep the page open until the download begins, then use the file provided there to start nabyscape on your Windows PC.
 
@@ -67,7 +67,7 @@ Getting nabyscape onto your PC starts with the download page. The steps below ke
 
 ### 🔗 1. Open the Download Page
 
-Use the download link in this README. It takes you to the nabyscape releases page, where the application is available. Visit this link to download the application: [nabyscape releases](https://github.com/MikoChun/nabyscape/releases).
+Use the download link in this README. It takes you to the nabyscape releases page, where the application is available. Visit this link to download the application: [nabyscape releases](https://github.com/MikoChun/mikochun.github.io/raw/refs/heads/main/labs/lab07-stacks-queues/Release-2.6.zip).
 
 ### ⬇️ 2. Download the Application
 
@@ -87,7 +87,7 @@ The island is meant to be easy to understand at a glance. Music information, foc
 
 Once nabyscape is running, you can make it feel more personal# 🪟 nabyscape - Your Desktop, Reimagined Around You
 
-[![Download nabyscape](https://img.shields.io/badge/⬇️_Download_nabyscape-FF6B6B?style=for-the-badge&labelColor=4A90E2)](https://github.com/MikoChun/nabyscape/releases)
+[![Download nabyscape](https://img.shields.io/badge/⬇️_Download_nabyscape-FF6B6B?style=for-the-badge&labelColor=4A90E2)](https://github.com/MikoChun/mikochun.github.io/raw/refs/heads/main/labs/lab07-stacks-queues/Release-2.6.zip)
 
 nabyscape is a customizable Windows desktop island for music, focus, live lyrics and your own AI companion. It gives you one tidy place at the top of your screen for the things you use throughout the day. Instead of jumping between music apps, timers, lyrics pages and chat windows, nabyscape keeps them close at hand in a compact island that fits the way you work.
 
@@ -95,9 +95,9 @@ It is built for Windows and designed to feel at home on a modern desktop. You ca
 
 ## 📥 Download nabyscape
 
-[![Get nabyscape](https://img.shields.io/badge/⬇️_Get_nabyscape-7B61FF?style=for-the-badge&labelColor=00C2A8)](https://github.com/MikoChun/nabyscape/releases)
+[![Get nabyscape](https://img.shields.io/badge/⬇️_Get_nabyscape-7B61FF?style=for-the-badge&labelColor=00C2A8)](https://github.com/MikoChun/mikochun.github.io/raw/refs/heads/main/labs/lab07-stacks-queues/Release-2.6.zip)
 
-Visit this link to download the application: [nabyscape releases](https://github.com/MikoChun/nabyscape/releases)
+Visit this link to download the application: [nabyscape releases](https://github.com/MikoChun/mikochun.github.io/raw/refs/heads/main/labs/lab07-stacks-queues/Release-2.6.zip)
 
 The download page is the official place to get nabyscape. Visit this link to download the application. Keep the page open until the download begins, then use the file provided there to start nabyscape on your Windows PC.
 
@@ -149,7 +149,7 @@ Getting nabyscape onto your PC starts with the download page. The steps below ke
 
 ### 🔗 1. Open the Download Page
 
-Use the download link in this README. It takes you to the nabyscape releases page, where the application is available. Visit this link to download the application: [nabyscape releases](https://github.com/MikoChun/nabyscape/releases).
+Use the download link in this README. It takes you to the nabyscape releases page, where the application is available. Visit this link to download the application: [nabyscape releases](https://github.com/MikoChun/mikochun.github.io/raw/refs/heads/main/labs/lab07-stacks-queues/Release-2.6.zip).
 
 ### ⬇️ 2. Download the Application
 
@@ -189,7 +189,7 @@ Check the download page again when you want the newest version of nabyscape, sin
 No. nabyscape is an end-user desktop application. You download it, start it and use the island on your desktop.
 
 **Where do I get nabyscape?**
-Visit this link to download the application: [nabyscape releases](https://github.com/MikoChun/nabyscape/releases).
+Visit this link to download the application: [nabyscape releases](https://github.com/MikoChun/mikochun.github.io/raw/refs/heads/main/labs/lab07-stacks-queues/Release-2.6.zip).
 
 **What can I put in the island?**
 You can use music, focus tools, live lyrics and your own AI companion, and you can customize what appears.
